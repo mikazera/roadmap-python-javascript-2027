@@ -1,0 +1,41 @@
+{
+  "projeto": "engenharia-reversa-cloud",
+  "arquivos": [
+    {
+      "nome": "cloud_mapa.py",
+      "tipo": "codigo",
+      "camada": "github_codigo",
+      "tamanho_bytes": 2573,
+      "sha256": "e2d3b382d28351429f415e93059f9cfbec8b842ae96d4ac8227d61f68f6c7f02",
+      "cartao": false,
+      "publicar_sem_ok": false
+    },
+    {
+      "nome": "auditoria_repo.py",
+      "tipo": "codigo",
+      "camada": "github_codigo",
+      "tamanho_bytes": 1609,
+      "sha256": "33d2ba2050f1fa510f978c711f0b1126993f12f2c399f4b6e982022f8f559505",
+      "cartao": false,
+      "publicar_sem_ok": false
+    },
+    {
+      "nome": "gemini-hermes-fluxo.md",
+      "tipo": "documentacao",
+      "camada": "github_codigo",
+      "tamanho_bytes": 1569,
+      "sha256": "ad5069eac9399ffd9317feca2cb391cc1f0d6388bed8ebcd6d0ce3217a18a9be",
+      "cartao": false,
+      "publicar_sem_ok": false
+    },
+    {
+      "nome": "github-escala.md",
+      "tipo": "documentacao",
+      "camada": "github_codigo",
+      "tamanho_bytes": 1251,
+      "sha256": "4f13e8bd09398e6ec4e482104161ade524339ccd73ef28ad085f98f0c26a1622",
+      "cartao": false,
+      "publicar_sem_ok": false
+    }
+  ]
+}
